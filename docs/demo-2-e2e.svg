@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="826" height="946" viewBox="0 0 826 946">
-<rect width="826" height="946" rx="10" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="826" height="528" viewBox="0 0 826 528">
+<rect width="826" height="528" rx="10" fill="#0d1117"/>
 <rect width="826" height="40" rx="10" fill="#161b22"/>
 <rect y="30" width="826" height="10" fill="#161b22"/>
 <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
@@ -18,38 +18,16 @@
 <text x="18" y="238" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">    {&quot;customer&quot;: &quot;王伟&quot;, &quot;product_model&quot;: &quot;9800x3d+5090&quot;, &quot;fault&quot;: &quot;开机反复自动重启&quot;, &quot;urgency&quot;: &quot;high…</text>
 <text x="18" y="257" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">② 跳过写表（--no-write）</text>
 <text x="18" y="276" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">③ 检索 Dify 知识库：开机反复自动重启应该怎么处理？</text>
-<text x="18" y="295" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">    知识库答复： “开机反复自动重启”先别反复强制关机。先判断是**电脑还是手机**，以及重启发生在**开机LOGO…</text>
-<text x="18" y="314" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="333" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">④ 汇总处理建议：</text>
-<text x="18" y="352" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   客户     ：王伟</text>
-<text x="18" y="371" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   型号     ：9800x3d+5090</text>
-<text x="18" y="390" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   故障     ：开机反复自动重启</text>
-<text x="18" y="409" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   紧急程度 ：🔴 高（需立即处理）</text>
-<text x="18" y="428" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   保修状态 ：在保</text>
-<text x="18" y="447" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   飞书记录 ：（演示模式，未写入）</text>
-<text x="18" y="466" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   知识库建议：“开机反复自动重启”先别反复强制关机。先判断是**电脑还是手机**，以及重启发生在**开机LOGO、…</text>
+<text x="18" y="295" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">    知识库答复：开机反复自动重启，可按以下顺序排查：  1. **断开所有外接设…（正文已省略）</text>
+<text x="18" y="314" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">④ 汇总处理建议：</text>
+<text x="18" y="333" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   客户     ：王伟</text>
+<text x="18" y="352" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   型号     ：9800x3d+5090</text>
+<text x="18" y="371" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   故障     ：开机反复自动重启</text>
+<text x="18" y="390" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   紧急程度 ：🔴 高（需立即处理）</text>
+<text x="18" y="409" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   保修状态 ：在保</text>
+<text x="18" y="428" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   飞书记录 ：（演示模式，未写入）</text>
+<text x="18" y="447" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   知识库建议：开机反复自动重启，可按以下顺序排查：（正文已省略）</text>
+<text x="18" y="466" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   路由动作 ：立即转人工加急群</text>
 <text x="18" y="485" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="504" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">2. **记录症状**：重启前有没有蓝屏、错误代码、发烫、异响、更新、摔落/进水；重启发生在哪个画面。</text>
-<text x="18" y="523" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">3. **断电检查**：拔掉所有外设/数据线，换插座或充电器；若发烫、异味、电池鼓包，立即停用。</text>
-<text x="18" y="542" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="561" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">按从简到难排查：</text>
-<text x="18" y="580" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="599" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">2. **检查电源**：台式换插座/电源线；笔记本换原装适配器，检查电池是否鼓包。电源老化很常见。</text>
-<text x="18" y="618" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">3. **散热/灰尘**：风扇是否转、是否过热；清灰需断电，不会拆机就别拆。</text>
-<text x="18" y="637" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">4. **进安全模式**：能进系统的话，卸载最近更新/显卡驱动/新装软件；用系统还原。</text>
-<text x="18" y="656" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">5. **看蓝屏代码**：Windows 里“系统属性→高级→启动和故障恢复→取消自动重新启动”，让蓝屏显示错误码；事件查…</text>
-<text x="18" y="675" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">6. **系统修复**：WinRE/PE 里运行 `sfc /scannow`、`DISM /Online /Cleanup-Image /RestoreHealth`、`chkdsk`…</text>
-<text x="18" y="694" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">7. **最小系统法**：台式可只留主板、CPU、一条内存、电源、显示器测试；内存金手指重插、清 CMOS。不会操作就…</text>
-<text x="18" y="713" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">8. **重装系统是最后手段**，先备份。若重装仍重启，基本是硬件：电源、内存、主板、散热、电池、硬盘等。</text>
-<text x="18" y="732" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="751" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">2. **强制重启**：安卓一般长按电源+音量下；iPhone 依次按音量+、音量-，再长按电源。</text>
-<text x="18" y="770" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">3. 安卓可进**安全模式**排除第三方软件；恢复模式清缓存（不同品牌不同，注意别误点清除数据）。</text>
-<text x="18" y="789" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">4. iPhone 可尝试恢复模式/DFU，但**会清数据**；先确认备份。</text>
-<text x="18" y="808" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">5. 若进水、摔落、发烫、电池鼓包，直接停用送修，可能是电池/主板/尾插/按键故障。</text>
-<text x="18" y="827" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="846" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="865" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">你可以告诉我：**是电脑还是手机、品牌型号、重启发生在哪个画面、有没有蓝屏/错误代码/进水摔落/最近更新**，…</text>
-<text x="18" y="884" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">   路由动作 ：立即转人工加急群</text>
-<text x="18" y="903" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="922" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">✅ 端到端链路完成，路由动作：立即转人工加急群</text>
+<text x="18" y="504" fill="#d2a8ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">✅ 端到端链路完成，路由动作：立即转人工加急群</text>
 </svg>
