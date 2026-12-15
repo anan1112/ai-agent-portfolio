@@ -1,0 +1,119 @@
+{
+  "name": "Step9-工单AI抽取-基础",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "ticket-basic",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "wp-step9-001",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        240,
+        300
+      ],
+      "webhookId": "ticket-basic-hook"
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $json.body || {};\nconst ticket = body.ticket || body['工单'] || body.text || JSON.stringify(body);\nconst prompt = `【角色】\n你是电脑售后客服工单信息抽取助手，负责从客户工单描述中准确提取关键信息，并严格按指定 JSON 格式输出。\n【任务】\n请阅读下方\"输入工单\"内容，抽取并输出以下字段：\n1. customer：客户姓名，只填姓名本身，不带\"客户\"\"先生/女士\"等称呼；未提及则填\"未知\"。\n2. product_model：产品型号或配置，保留原始写法，如\"9800x3d+5090\"；未提及则填\"未知\"。\n3. fault：故障现象或咨询事项，用简短短语概括；若为咨询类且无故障描述，填写咨询事项，如\"咨询保修政策\"；未提及则填\"未知\"。\n4. urgency：紧急程度，只能输出 high、medium、low 之一。\n5. in_warranty：是否在保修期内，只能输出 true 或 false。\n【约束】\n- urgency 判断规则：\n- high：今天/明天要用、立即、很着急、重要会议、业务中断、时间压力极大；\n- medium：近期几天内需要处理、一般着急、影响部分使用；\n- low：无明确时间压力、咨询类、可延后处理、\"不着急\"。\n- in_warranty 判断规则：\n- 明确写\"保修期内/在保/可保修\"输出 true；\n- 明确写\"已过保修期/过保/不在保修范围\"输出 false；\n- 若仅咨询保修政策、未明确是否在保，默认输出 false；\n- 若出现\"刚买不久但已过保\"等矛盾，以工单中明确的保修结论为准；仍无法判断时默认输出 false。\n- 只输出 JSON，不要输出解释、前后缀、Markdown 代码块。\n- JSON 必须合法，字段名和字段顺序固定如下，布尔值不要加引号。\n【输出格式】\n{\n\"customer\": \"安安\",\n\"product_model\": \"9800x3d+5090\",\n\"fault\": \"开机反复自动重启\",\n\"urgency\": \"high\",\n\"in_warranty\": false\n}\n【输入工单】\n` + ticket;\nreturn [{ json: { prompt, ticket } }];\n"
+      },
+      "id": "code-step9-prompt",
+      "name": "Build Prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.deepseek.com/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.DEEPSEEK_API_KEY }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'deepseek-v4-flash', messages: [{ role: 'user', content: $json.prompt }], response_format: { type: 'json_object' }, stream: false }) }}",
+        "options": {}
+      },
+      "id": "http-step9-ai",
+      "name": "DeepSeek AI",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        680,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { reply: $json.choices[0].message.content } }}",
+        "options": {}
+      },
+      "id": "resp-step9-001",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        900,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Build Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Prompt": {
+      "main": [
+        [
+          {
+            "node": "DeepSeek AI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DeepSeek AI": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
