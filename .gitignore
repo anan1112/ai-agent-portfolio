@@ -1,0 +1,28 @@
+# ===== 密钥与本地凭证（绝不上云） =====
+.env
+.env.*
+!.env.example
+
+# ===== 本地运行环境 =====
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
+
+# ===== 本地数据库（含测试数据） =====
+*.db
+
+# ===== 诊断/调试残留（含 base_token、工作流 ID 等敏感线索） =====
+diag_*.py
+diag_*.json
+.step10_id
+n8n_server.log
+_e2e_run.txt
+
+# ===== 编辑器/系统 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
