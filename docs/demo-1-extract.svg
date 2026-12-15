@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="826" height="471" viewBox="0 0 826 471">
+<rect width="826" height="471" rx="10" fill="#0d1117"/>
+<rect width="826" height="40" rx="10" fill="#161b22"/>
+<rect y="30" width="826" height="10" fill="#161b22"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<text x="413.0" y="25" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">作品① · 工单结构化抽取（3/3 通过）</text>
+<text x="18" y="67" fill="#58a6ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">$ python extract_ticket.py</text>
+<text x="18" y="86" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="105" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">=== 测试 1 ===</text>
+<text x="18" y="124" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">工单： 客户王伟反馈，刚买的 X200 设备开机黑屏，明天上午就要用来投标，非常着急，还在保修期内。</text>
+<text x="18" y="143" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">输出： {&quot;customer&quot;: &quot;王伟&quot;, &quot;product_model&quot;: &quot;X200&quot;, &quot;fault&quot;: &quot;开机黑屏&quot;, &quot;urgency&quot;: &quot;high&quot;, &quot;in_warran…</text>
+<text x="18" y="162" fill="#3fb950" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">结果： 通过 ✅</text>
+<text x="18" y="181" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">期望： {&quot;customer&quot;: &quot;王伟&quot;, &quot;product_model&quot;: &quot;X200&quot;, &quot;urgency&quot;: &quot;high&quot;, &quot;in_warranty&quot;: true} fault 含关…</text>
+<text x="18" y="200" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="219" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">=== 测试 2 ===</text>
+<text x="18" y="238" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">工单： 陈女士咨询，三年前买的 9800x3d+5090 主机最近有点卡，不着急，已经过保了。</text>
+<text x="18" y="257" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">输出： {&quot;customer&quot;: &quot;陈&quot;, &quot;product_model&quot;: &quot;9800x3d+5090&quot;, &quot;fault&quot;: &quot;主机运行卡顿&quot;, &quot;urgency&quot;: &quot;low&quot;, &quot;…</text>
+<text x="18" y="276" fill="#3fb950" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">结果： 通过 ✅</text>
+<text x="18" y="295" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">期望： {&quot;customer&quot;: &quot;陈&quot;, &quot;product_model&quot;: &quot;9800x3d+5090&quot;, &quot;urgency&quot;: &quot;low&quot;, &quot;in_warranty&quot;: false} faul…</text>
+<text x="18" y="314" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="333" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">=== 测试 3 ===</text>
+<text x="18" y="352" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">工单： 有人问你们这个设备支不支持上门安装？</text>
+<text x="18" y="371" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">输出： {&quot;customer&quot;: &quot;未知&quot;, &quot;product_model&quot;: &quot;未知&quot;, &quot;fault&quot;: &quot;咨询是否支持上门安装&quot;, &quot;urgency&quot;: &quot;low&quot;,…</text>
+<text x="18" y="390" fill="#3fb950" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">结果： 通过 ✅</text>
+<text x="18" y="409" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">期望： {&quot;customer&quot;: &quot;未知&quot;, &quot;product_model&quot;: &quot;未知&quot;, &quot;urgency&quot;: &quot;low&quot;, &quot;in_warranty&quot;: false} fault 含关…</text>
+<text x="18" y="428" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="447" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">汇总：3/3 通过</text>
+</svg>
