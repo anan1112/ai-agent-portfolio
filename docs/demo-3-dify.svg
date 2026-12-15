@@ -1,39 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="788" height="642" viewBox="0 0 788 642">
-<rect width="788" height="642" rx="10" fill="#0d1117"/>
-<rect width="788" height="40" rx="10" fill="#161b22"/>
-<rect y="30" width="788" height="10" fill="#161b22"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="818" height="585" viewBox="0 0 818 585">
+<rect width="818" height="585" rx="10" fill="#0d1117"/>
+<rect width="818" height="40" rx="10" fill="#161b22"/>
+<rect y="30" width="818" height="10" fill="#161b22"/>
 <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
 <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
 <circle cx="62" cy="20" r="6" fill="#27c93f"/>
-<text x="394.0" y="25" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">作品② · Dify 知识库问答（4/4 通过）</text>
+<text x="409.0" y="25" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">作品② · Dify 知识库问答（4/4 通过）</text>
 <text x="18" y="67" fill="#58a6ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">$ python ask_dify.py</text>
 <text x="18" y="86" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
 <text x="18" y="105" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【问 1】9800x3d+5090 主机的保修期是几年？</text>
-<text x="18" y="124" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】9800x3d+5090 主机整机保修 **3 年**，包含主板、显卡、内存、电源。</text>
+<text x="18" y="124" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】9800X3D + 5090 主机整机保修 **3 年**，包含主板、显卡、内存、电源。</text>
 <text x="18" y="143" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
 <text x="18" y="162" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
 <text x="18" y="181" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【问 2】开机黑屏应该怎么处理？</text>
-<text x="18" y="200" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】根据售后知识库，开机黑屏时关键处理是：**若仍黑屏，记录机身上的故障代码（通常为“E0”开头），联…</text>
+<text x="18" y="200" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】开机黑屏可按以下方式处理：</text>
 <text x="18" y="219" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="238" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">由于检索到的说明书片段未包含完整前置排查步骤，建议先做以下基础检查（不要拆机）：</text>
-<text x="18" y="257" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="276" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">1. **确认电源与开机状态**：检查电源线/适配器是否连接牢靠，电源指示灯、风扇是否工作。</text>
-<text x="18" y="295" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">2. **检查显示连接**：如果是台式机，检查显示器电源和视频线；可尝试外接显示器。</text>
-<text x="18" y="314" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">3. **强制重启**：长按电源键约10秒关机，再重新开机。</text>
-<text x="18" y="333" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">4. **观察故障代码/报警声**：查看机身是否有“E0”开头故障代码或异常报警。</text>
-<text x="18" y="352" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">5. **仍黑屏**：记录故障代码，联系售后客服处理。</text>
+<text x="18" y="238" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">1. 先按售后说明书中的“开机黑屏”章节进行排查。</text>
+<text x="18" y="257" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">2. 若仍黑屏，记录机身上的故障代码（通常为“E0”开头）。</text>
+<text x="18" y="276" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">3. 联系售后客服，并提供故障代码；如出现蓝屏，也一并记录蓝屏错误代码。</text>
+<text x="18" y="295" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">4. 不建议自行拆机，以免影响保修或造成二次损坏。</text>
+<text x="18" y="314" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="333" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">目前知识库中仅提供了“若仍黑屏，记录故障代码并联系售后”的关键步骤，完整排查流程建议以产品说明书或售后客…</text>
+<text x="18" y="352" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
 <text x="18" y="371" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="390" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">如果黑屏同时伴随异味、冒烟、异常响声，请立即断电并联系售后。</text>
-<text x="18" y="409" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
-<text x="18" y="428" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="447" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【问 3】三四线城市上门安装要收费吗？</text>
-<text x="18" y="466" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】需要收费。三四线城市上门安装需额外收取 **50 元上门费**；一二线城市市区支持免费上门安装。</text>
-<text x="18" y="485" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
-<text x="18" y="504" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="523" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【问 4】购机多久内可以申请退货？</text>
-<text x="18" y="542" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】自签收之日起 **7 天内**，产品出现**非人为质量问题**，可以申请退货。</text>
-<text x="18" y="561" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
-<text x="18" y="580" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
-<text x="18" y="599" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">==============================================</text>
-<text x="18" y="618" fill="#3fb950" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">🎉 验收通过：4/4 题全部命中知识库答案</text>
+<text x="18" y="390" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【问 3】三四线城市上门安装要收费吗？</text>
+<text x="18" y="409" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】要收费。根据售后说明：全国一二线城市市区支持免费上门安装；**三四线城市需额外收取 50 元上门费*…</text>
+<text x="18" y="428" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
+<text x="18" y="447" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="466" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【问 4】购机多久内可以申请退货？</text>
+<text x="18" y="485" fill="#79c0ff" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">【答】自签收之日起 **7 天内**，产品出现**非人为质量问题**，可申请退货。</text>
+<text x="18" y="504" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">  ✅ 答案命中全部关键词 （工作流知识片段已注入答案）</text>
+<text x="18" y="523" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve"></text>
+<text x="18" y="542" fill="#c9d1d9" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">==============================================</text>
+<text x="18" y="561" fill="#3fb950" font-family="Consolas,Monaco,monospace" font-size="13" xml:space="preserve">🎉 验收通过：4/4 题全部命中知识库答案</text>
 </svg>
