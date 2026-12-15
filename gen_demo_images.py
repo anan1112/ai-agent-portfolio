@@ -102,20 +102,30 @@ def demo2():
     out = run("e2e_demo.py", ("--no-write",))
     raw = out.strip().splitlines()
     lines = ["$ python e2e_demo.py --no-write", ""]
-    skip_kb = False
+    mode = "normal"  # normal / skip_reply / skip_advice
     for ln in raw:
         s = ln.strip()
-        if s.startswith("③ 检索 Dify") or s.startswith("    知识库答复"):
-            lines.append(clip(ln, 104))
-            skip_kb = s.startswith("    知识库答复")
-            continue
-        if skip_kb:
-            # 跳过知识库长文正文，直到遇到 ④
+        if mode == "skip_reply":
             if s.startswith("④"):
-                skip_kb = False
+                mode = "normal"
             else:
                 continue
-        if s.startswith("【") or s.startswith("##") or s.startswith("-") or s.startswith("1."):
+        elif mode == "skip_advice":
+            if s.startswith("路由动作"):
+                mode = "normal"
+            else:
+                continue
+        if s.startswith("知识库答复") or s.startswith("    知识库答复"):
+            brief = s.split("：", 1)[-1].split(":", 1)[-1].strip()
+            lines.append("    知识库答复：" + clip(brief, 58) + "（正文已省略）")
+            mode = "skip_reply"
+            continue
+        if s.startswith("知识库建议"):
+            brief = s.split("：", 1)[-1].split(":", 1)[-1].strip()
+            lines.append("   知识库建议：" + clip(brief, 40) + "（正文已省略）")
+            mode = "skip_advice"
+            continue
+        if s.startswith("【") or s.startswith("##") or s.startswith("-") or re.match(r"^\d+\.", s):
             continue
         lines.append(ln)
     to_svg("端到端集成 · 工单→分诊→知识库→路由", lines, os.path.join(DOCS, "demo-2-e2e.svg"))
